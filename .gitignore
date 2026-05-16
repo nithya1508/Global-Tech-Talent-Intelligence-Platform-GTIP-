@@ -1,0 +1,21 @@
+# Generated Power BI exports (run 02_run_sql_export.py to recreate)
+data/export_*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter (if you add notebooks later)
+.ipynb_checkpoints/
+
+# DuckDB temp files
+*.duckdb
+*.wal
